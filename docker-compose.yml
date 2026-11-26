@@ -1,0 +1,28 @@
+name: shiftcheck
+
+services:
+  be:
+    build: ./be
+    env_file: .env
+    environment:
+      CACHE_DIR: /app/var/cache
+    ports:
+      - "127.0.0.1:${BE_PORT:-8000}:8000"
+    volumes:
+      - ./data:/app/data:ro
+      - ai_cache:/app/var/cache
+
+  fe:
+    build: ./fe
+    environment:
+      SHIFTCHECK_API_URL: http://be:8000
+    ports:
+      - "127.0.0.1:${FE_PORT:-8501}:8501"
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      be:
+        condition: service_healthy
+
+volumes:
+  ai_cache:

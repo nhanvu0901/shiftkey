@@ -1,0 +1,64 @@
+.stMainBlockContainer {
+    max-width: 1120px;
+    padding-top: 2.5rem;
+    padding-bottom: 4rem;
+}
+[data-testid="stAppViewContainer"] {
+    background: #0e141b;
+}
+[data-testid="stSidebar"] {
+    background: #151f2a;
+    border-right: 1px solid #2a3a49;
+}
+[class*="st-key-notification-card-"],
+[class*="st-key-analysis-card-"],
+[class*="st-key-conflict-card-"],
+[class*="st-key-context-card-"] {
+    background: #182330;
+    border-color: #2a3a49;
+    border-radius: 14px;
+}
+[data-testid="stButton"] button {
+    min-height: 2.75rem;
+    border-radius: 10px;
+    font-weight: 600;
+}
+[data-testid="stButton"] button[kind="primary"]:not(:disabled),
+[data-testid="stButton"] button[kind="primary"]:not(:disabled) p {
+    color: #062a26;
+    background-color: #2dd4bf;
+    border-color: #2dd4bf;
+}
+[data-testid="stButton"] button[kind="primary"]:disabled,
+[data-testid="stButton"] button[kind="primary"]:disabled p {
+    color: #7f8ea0;
+    background-color: #22303d;
+    border-color: #2a3a49;
+    cursor: not-allowed;
+}
+h1, h2, h3 {
+    letter-spacing: -0.035em;
+}
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+    color: #94a6ba;
+    opacity: 1;
+}
+.st-key-analysis-running [data-stale="true"] {
+    display: none;
+}
+[class*="st-key-conflict-card-"] {
+    border-left: 4px solid #f87171;
+}
+.shiftcheck-copy {
+    width: 100%;
+    min-height: 2.75rem;
+    border: 1px solid #2dd4bf;
+    border-radius: 10px;
+    background: #2dd4bf;
+    color: #062a26;
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}

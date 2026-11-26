@@ -1,0 +1,88 @@
+{
+  "notifications": [
+    {
+      "id": "n1",
+      "source": "ShiftPal",
+      "sender": "ShiftPal",
+      "received_at": "2026-10-22T20:15:00-03:00",
+      "text": "Swap request declined: Your request to swap Sat Oct 24, 9:00 AM to 3:00 PM was declined. You are still scheduled."
+    },
+    {
+      "id": "n2",
+      "source": "ShiftPal",
+      "sender": "ShiftPal",
+      "received_at": "2026-10-22T23:58:00-03:00",
+      "text": "Swap request declined: Your request to swap Fri Oct 23, 4:00 to 10:00 PM was declined. You are still scheduled."
+    },
+    {
+      "id": "n3",
+      "source": "TeamHub",
+      "sender": "Tide Swim - Coach Darcy",
+      "received_at": "2026-10-22T22:31:00-03:00",
+      "text": "Bus leaves 2:00 sharp tomorrow. Lights out by 10 tonight, warm-up is 6:45 AM Saturday."
+    },
+    {
+      "id": "n4",
+      "source": "Clinical Placement Office",
+      "sender": "Clinical Placement Office",
+      "received_at": "2026-10-22T09:00:00-03:00",
+      "text": "SECOND NOTICE: Immunization records due Oct 30. Winter placements can't be confirmed without updated records. Upload to the placement portal by Fri Oct 30."
+    },
+    {
+      "id": "n5",
+      "source": "Brightspace",
+      "sender": "NURS 2100",
+      "received_at": "2026-10-22T07:02:00-03:00",
+      "text": "Quiz 4 opens Mon Oct 26."
+    },
+    {
+      "id": "n6",
+      "source": "ShiftPal",
+      "sender": "ShiftPal",
+      "received_at": "2026-10-22T12:10:00-03:00",
+      "text": "New schedule posted: You're scheduled Sat Nov 14, 10:00 AM - 4:00 PM at Harbour Foods."
+    },
+    {
+      "id": "n7",
+      "source": "TeamHub",
+      "sender": "Tide Swim - Coach Darcy",
+      "received_at": "2026-10-22T18:40:00-03:00",
+      "text": "Atlantic Winter Champs Nov 28-29 is confirmed! Bus leaves Fri Nov 27 at 2 PM from the Aquatic Centre."
+    },
+    {
+      "id": "n8",
+      "source": "Messages",
+      "sender": "Mom",
+      "received_at": "2026-10-22T21:12:00-03:00",
+      "text": "Good luck this weekend sweetie! Call me Sunday"
+    },
+    {
+      "id": "n9",
+      "source": "Instagram",
+      "sender": "Instagram",
+      "received_at": "2026-10-23T00:48:00-03:00",
+      "text": "maddie.swims and 3 others liked your story."
+    },
+    {
+      "id": "n10",
+      "source": "ShiftPal",
+      "sender": "ShiftPal",
+      "received_at": "2026-10-23T08:00:00-03:00",
+      "text": "Swap approved: Morgan will cover your Sat Oct 24, 9:00 AM to 3:00 PM shift at Harbour Foods. You are no longer scheduled for that shift."
+    },
+    {
+      "id": "n11",
+      "source": "ShiftPal",
+      "sender": "ShiftPal",
+      "received_at": "2026-10-23T08:15:00-03:00",
+      "text": "Schedule change confirmed: Your Sat Nov 14 shift at Harbour Foods has moved from 10:00 AM-4:00 PM to 6:00 PM-10:00 PM on the same day. The new time is confirmed."
+    },
+    {
+      "id": "n12",
+      "source": "ShiftPal",
+      "sender": "ShiftPal",
+      "received_at": "2026-10-23T08:30:00-03:00",
+      "text": "New shift confirmed: You are scheduled Sun Oct 25, 10:00 AM-4:00 PM at Harbour Foods. This is an additional shift and has been assigned to you."
+    }
+  ]
+}

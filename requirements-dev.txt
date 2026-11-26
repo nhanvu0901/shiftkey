@@ -1,0 +1,2 @@
+-r be/requirements-dev.txt
+-r fe/requirements-dev.txt
