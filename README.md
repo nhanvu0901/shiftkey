@@ -4,7 +4,7 @@
 
 [Live app](https://shiftcheck-nhan.azurewebsites.net) | [Demo video](DEMO_VIDEO_URL) | [Source](https://github.com/nhanvu0901/shiftkey)
 
-![ShiftCheck Notifications view showing the sample messages](docs/images/notifications-view.png)
+![ShiftCheck Results screen: three shifts to adjust, three updates applied, message ready, and the first clashes listed](docs/images/results-view.png)
 
 The app uses fictional sample data. It never sends messages or changes a real calendar. The first analysis on the live app can take three to four minutes because it makes fresh AI calls on free models.
 
@@ -17,6 +17,8 @@ The friction point is not the calendar. It is the messages. A shift change from 
 ## The solution
 
 ShiftCheck reads Chloe's notifications and her calendar together, works out which shifts now clash with swimming or school, and drafts a message to Dana that Chloe can edit and send herself.
+
+![The Notifications view with the sample messages from work, the swim team, school and friends](docs/images/notifications-view.png)
 
 What it does:
 
