@@ -2,7 +2,7 @@
 
 **Catches the work shifts that clash with swimming and school, and drafts the message to the manager.**
 
-[Live app](https://shiftcheck-nhan.azurewebsites.net) | [Demo video](DEMO_VIDEO_URL) | [Source](https://github.com/nhanvu0901/shiftkey)
+[Live app](https://shiftcheck-nhan.azurewebsites.net) | [Demo video](docs/demo.mp4) | [Source](https://github.com/nhanvu0901/shiftkey)
 
 ![ShiftCheck Results screen: three shifts to adjust, three updates applied, message ready, and the first clashes listed](docs/images/results-view.png)
 
