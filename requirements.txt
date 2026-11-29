@@ -1,0 +1,2 @@
+-r be/requirements.txt
+-r fe/requirements.txt

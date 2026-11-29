@@ -127,7 +127,7 @@ def run_analysis(client: BackendClient, notifications: list[dict], context: tupl
             st.write("Checking the updated calendar for clashes")
             st.write("Drafting a message to Dana")
             with st.spinner("This can take a few minutes. Keep this tab open.", show_time=True):
-                analysis = client.review(notifications, "off")
+                analysis = client.review(notifications, os.getenv("SHIFTCHECK_CACHE_MODE", "off"))
         store_results(analysis, notifications, context)
     except BackendError as error:
         st.session_state["review_error"] = str(error)
@@ -216,6 +216,7 @@ def main():
                 "Backend URL", value=os.getenv("SHIFTCHECK_API_URL", "http://127.0.0.1:8000"), disabled=running,
             )
         st.caption("Times shown in America/Halifax")
+        st.caption("[Source code on GitHub](https://github.com/nhanvu0901/shiftkey)")
 
     context = (api_url, raw)
     has_results = st.session_state.get("matches") is not None

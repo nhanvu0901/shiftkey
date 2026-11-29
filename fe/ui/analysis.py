@@ -1,4 +1,5 @@
 import html
+import os
 
 import streamlit as st
 
@@ -138,7 +139,7 @@ def show_draft(client: BackendClient, draft: dict | None, draft_error: str | Non
         try:
             with st.spinner("Checking your edited message..."):
                 st.session_state["draft_checks"] = client.check_draft(
-                    text, "off", st.session_state.get("review_notifications", []),
+                    text, os.getenv("SHIFTCHECK_CACHE_MODE", "off"), st.session_state.get("review_notifications", []),
                 )
                 st.session_state["checked_text"] = text
         except BackendError as error:
